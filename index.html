@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loutkové divadlo Třemošná</title>
+    <meta
+        name="description"
+        content="Loutkové divadlo Třemošná. Aktuální program, repertoár a příběh souboru, který hraje pro malé i velké od roku 1917."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Purple+Purse&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <div class="container nav-row">
+                <a class="brand" href="#uvod" aria-label="Loutkové divadlo Třemošná">
+                    <span class="brand-mark" aria-hidden="true"></span>
+                    <span class="brand-text">
+                        <strong>Loutkové divadlo</strong>
+                        <span>Třemošná</span>
+                    </span>
+                </a>
+
+                <nav class="main-nav" aria-label="Hlavní navigace">
+                    <a href="#program">Program</a>
+                    <a href="#repertoar">Repertoár</a>
+                    <a href="#o-nas">O nás</a>
+                    <a href="#galerie">Galerie</a>
+                    <a href="#kontakt">Kontakt</a>
+                </nav>
+
+                <a class="pill-button pill-button--warm" href="#program">Aktuální program</a>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero" id="uvod">
+                <div class="container hero-grid">
+                    <div class="hero-copy">
+                        <p class="eyebrow">Loutkové divadlo</p>
+                        <h1>Loutkové divadlo <span>Třemošná</span></h1>
+                        <p class="hero-stat"><strong>105</strong> let příběhů pro malé i velké</p>
+                        <p class="hero-text">
+                            Přijďte s dětmi a zažijte kouzelný svět pohádek.
+                            Hrajeme pro malé i velké, už od roku 1917.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a class="pill-button pill-button--mint" href="#program">Aktuální program</a>
+                            <a class="pill-button pill-button--warm ghost-arrow" href="#o-nas">O souboru</a>
+                        </div>
+                    </div>
+
+                    <div class="hero-stage" aria-hidden="true">
+                        <div class="hero-stage__art"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="program-section section-panel" id="program">
+                <div class="container">
+                    <div class="section-heading">
+                        <span class="section-heading__line"></span>
+                        <h2>Aktuální program</h2>
+                        <span class="section-heading__line"></span>
+                    </div>
+
+                    <div class="program-switch" aria-label="Přepínání výběru programu">
+                        <button class="program-switch__item is-active" type="button">Nadcházející představení</button>
+                        <button class="program-switch__item" type="button">Celá sezóna</button>
+                    </div>
+
+                    <div class="cards-grid" id="repertoar">
+                        <article class="show-card">
+                            <div class="show-card__image show-card__image--kasparek"></div>
+                            <div class="show-card__body">
+                                <h3>Kašpárek a čert</h3>
+                                <p class="show-card__meta">10 LEDEN | 15:00</p>
+                                <p>Veselá pohádka o chytrém Kašpárkovi a popleteném čertovi.</p>
+                                <a class="pill-button pill-button--mint" href="#kontakt">Více informací</a>
+                            </div>
+                        </article>
+
+                        <article class="show-card featured">
+                            <div class="show-card__image show-card__image--zlatovlaska"></div>
+                            <div class="show-card__body">
+                                <h3>Zlatovláska</h3>
+                                <p class="show-card__meta">7 ÚNOR | 17:00</p>
+                                <p>Klasická pohádka o princezně se zlatými vlasy.</p>
+                                <a class="pill-button pill-button--warm" href="#kontakt">Více informací</a>
+                            </div>
+                        </article>
+
+                        <article class="show-card">
+                            <div class="show-card__image show-card__image--honza"></div>
+                            <div class="show-card__body">
+                                <h3>Honza a drak</h3>
+                                <p class="show-card__meta">14 BŘEZEN | 16:00</p>
+                                <p>Dobrodružství odvážného Honzy a strašlivého draka.</p>
+                                <a class="pill-button pill-button--warm" href="#kontakt">Více informací</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="history-section" id="o-nas">
+                <div class="container">
+                    <div class="section-heading section-heading--accent">
+                        <span class="section-heading__line"></span>
+                        <h2>105 let s vámi</h2>
+                        <span class="section-heading__line"></span>
+                    </div>
+
+                    <div class="history-grid">
+                        <div class="history-copy">
+                            <p class="history-copy__title">Naše historie</p>
+                            <p>
+                                Už od roku 1917 přinášíme radost dětem i dospělým.
+                                Podívejte se na naši cestu časem a objevte, jak divadlo roste spolu s publikem.
+                            </p>
+                            <a class="pill-button pill-button--warm ghost-arrow" href="#kontakt">Více o nás</a>
+                        </div>
+
+                        <div class="polaroid-stack" id="galerie" aria-label="Historické fotografie souboru">
+                            <figure class="polaroid polaroid--old">
+                                <div class="polaroid__image"></div>
+                                <figcaption>1920</figcaption>
+                            </figure>
+                            <figure class="polaroid polaroid--new">
+                                <div class="polaroid__image"></div>
+                                <figcaption>Dnes</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer" id="kontakt">
+            <div class="container site-footer__row">
+                <div>
+                    <strong>Loutkové divadlo Třemošná</strong>
+                    <p>Hrajeme srdcem pro malé i velké diváky.</p>
+                </div>
+                <a class="pill-button pill-button--mint" href="mailto:info@divadlotremosna.cz">Napsat souboru</a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
