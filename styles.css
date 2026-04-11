@@ -561,17 +561,6 @@ button {
     padding: 2.75rem 0 5rem;
 }
 
-.history-section::before {
-    content: "";
-    position: absolute;
-    left: 50%;
-    bottom: 1.5rem;
-    width: min(48.75rem, 88vw);
-    height: 11.875rem;
-    transform: translateX(-50%);
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(244, 190, 92, 0.48), rgba(244, 190, 92, 0.06) 60%, transparent 70%);
-}
 
 .history-grid {
     display: grid;
