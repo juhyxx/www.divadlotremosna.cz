@@ -6,12 +6,12 @@ Staticky web pripraveny pro nasazeni na GitHub Pages.
 
 Repozitar obsahuje workflow [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml), ktere pri pushi do vetve `main` publikuje obsah repozitare jako GitHub Pages artifact bez build kroku.
 
-Po prvnim pushi do GitHubu v nastaveni repozitare zapnete:
+Workflow se pokusí Pages automaticky povolit pro repozitář (GitHub Actions source), takže po prvním pushi by se web měl nasadit automaticky.
+
+Pokud nasazeni selze kvuli opravenim nebo organizacnim pravidlum, nastavte rucne:
 
 1. `Settings -> Pages`
 2. `Source: GitHub Actions`
-
-Potom se web nasadi automaticky po kazde zmene v `main`.
 
 ## Poznamky
 
