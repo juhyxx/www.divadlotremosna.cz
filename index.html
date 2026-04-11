@@ -1,405 +1,607 @@
 <!DOCTYPE html>
 <html lang="cs">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Loutkové divadlo Třemošná</title>
-    <meta
-        name="description"
-        content="Loutkové divadlo Třemošná. Aktuální program, repertoár a příběh souboru, který hraje pro malé i velké od roku 1917."
-    >
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Purple+Purse&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Loutkové divadlo Třemošná</title>
+        <meta
+            name="description"
+            content="Loutkové divadlo Třemošná. Aktuální program, repertoár a příběh souboru, který hraje pro malé i velké od roku 1917.">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Purple+Purse&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
 
-    <div class="page-shell">
-        <header class="site-header">
-            <div class="container nav-row">
+        <div class="page-shell">
+            <header class="site-header">
+                <div class="container nav-row">
                     <span class="brand-mark" aria-hidden="true"></span>
                     <span class="brand-text">
                         <strong>Loutkové divadlo</strong>
                         <span>Třemošná</span>
                     </span>
 
-                <nav aria-label="Hlavní navigace">
-                    <a href="#program">Aktuální program</a>
-                    <a href="#repertoar">Repertoár</a>
-                    <a href="#zajezdy">Zájezdová představení</a>
-                    <a href="#o-nas">O souboru</a>
-                    <a href="#granty">Granty</a>
-                    <a href="#galerie">Fotoarchiv</a>
-        
-                </nav>
-        </header>
+                    <nav aria-label="Hlavní navigace">
+                        <a href="#program">Aktuální program</a>
+                        <a href="#repertoar">Repertoár</a>
+                        <a href="#zajezdy">Zájezdová představení</a>
+                        <a href="#o-nas">O souboru</a>
+                        <a href="#granty">Granty</a>
+                        <a href="#galerie">Fotoarchiv</a>
 
-        <main>
-            <section class="hero" id="uvod">
-                <div class="container hero-grid">
-                    <div class="hero-copy">
-                        <h1 ><div style="font-size: 3.3rem;">Loutkové divadlo</div> <span>Třemošná</span></h1>
-                        <p class="hero-stat"><strong>105</strong> let na scéně</p>
-                        <p class="hero-text">
-                            Třemošenské loutkové divadlo pravidelně hraje v DDM Kamarád
-                            a hostuje po mnoha místech Plzeňska i mimo něj. 
-                        </p>
+                    </nav>
+                </header>
 
+                <main>
+                    <section class="hero" id="uvod">
+                        <div class="container hero-grid">
+                            <div class="hero-copy">
+                                <h1><div style="font-size: 3.3rem;">Loutkové
+                                        divadlo</div>
+                                    <span>Třemošná</span></h1>
 
-                        <div class="hero-actions">
-                            <a class="pill-button pill-button--mint" href="#program">Aktuální program</a>
-                            <a class="pill-button pill-button--warm ghost-arrow" href="#repertoar">Kompletní repertoár</a>
-                        </div>
-                    </div>
+                                <p class="hero-text">
+                                    Třemošenské loutkové divadlo pravidelně
+                                    hraje v DDM Kamarád
+                                    a hostuje po mnoha místech Plzeňska i
+                                    mimo
+                                    něj.
+                                </p>
+                                <p class="hero-stat">
 
-                    <div class="hero-stage" aria-hidden="true">
-                        <div class="hero-stage__art"></div>
-                    </div>
-                </div>
-            </section>
-
-            <section id="program">
-                <div class="container">
-                    <div class="section-heading">
-                        <span class="section-heading__line"></span>
-                        <h2>Aktuální program</h2>
-                        <span class="section-heading__line"></span>
-                    </div>
-
-                    <div class="program-switch" aria-label="Přepínání výběru programu">
-                        <button class="program-switch__item is-active" type="button">2. část sezóny 2025/2026</button>
-                        <button class="program-switch__item" type="button" id="zajezdy">Zájezdová představení</button>
-                    </div>
-
-                    <p class="section-note">
-                        Vstupné je 50 Kč. Vstupenky na představení v DDM Kamarád se prodávají 20 minut
-                        před začátkem, u zájezdových představení zajišťují prodej jednotliví pořadatelé.
-                    </p>
-                    <p class="section-note">
-                        Druhá část sezóny 2025/2026 na původním webu pokračuje dále tituly Popelka, Čert a Káča
-                        a oslavou dne dětí s pohádkou Zlatovláska. Soubor tak během několika měsíců střídá
-                        domácí termíny v Třemošné s hostováními v Holoubkově, Horní Bříze, Hůrkách nebo Třebestovicích.
-                    </p>
-
-                    <div class="cards-grid">
-                        <article class="show-card">
-                            <div class="show-card__image show-card__image--kasparek"></div>
-                            <div class="show-card__body">
-                                <h3>Jak Honza vyzrál na princeznu</h3>
-                                <p class="show-card__meta">10 LEDEN | 15:00 | DDM Kamarád Třemošná</p>
-                                <p>Lednové sobotní představení na domovské scéně souboru pro malé i velké diváky.</p>
-                                <p class="show-card__detail">Programová řada otevírá sezónní blok klasickou pohádkou, která navazuje na dlouhodobou tradici rodinných představení v DDM Kamarád.</p>
-                                <a class="pill-button pill-button--mint" href="#kontakt">Podrobnosti</a>
+                                    <strong>105</strong> let na
+                                    scéně</p>
                             </div>
-                        </article>
 
-                        <article class="show-card show-card--featured">
-                            <div class="show-card__image show-card__image--zlatovlaska"></div>
-                            <div class="show-card__body">
-                                <h3>Aladinova kouzelná lampa</h3>
-                                <p class="show-card__meta">7 ÚNOR | 15:00 | DDM Kamarád Třemošná</p>
-                                <p>Únorový titul z aktuální sezóny hraný na domovské scéně v Třemošné.</p>
-                                <p class="show-card__detail">Na webu patří mezi ukázky širšího repertoáru, který vedle klasických látek nabízí i pohádky s orientální nebo dobrodružnou atmosférou.</p>
-                                <a class="pill-button pill-button--warm" href="#kontakt">Podrobnosti</a>
+                            <div class="hero-stage" aria-hidden="true">
+                                <div class="hero-stage__art"></div>
                             </div>
-                        </article>
+                        </div>
+                    </section>
 
-                        <article class="show-card">
-                            <div class="show-card__image show-card__image--honza"></div>
-                            <div class="show-card__body">
-                                <h3>Kašpárek vaří živou vodu, O pyšné base</h3>
-                                <p class="show-card__meta">14 BŘEZEN | 15:00 | DDM Kamarád Třemošná</p>
-                                <p>Březnové představení, které soubor uvádí doma i při zájezdových vystoupeních.</p>
-                                <p class="show-card__detail">Stejný titul se v jarní části sezóny objevuje i na výjezdu do Holoubkova, což dobře ukazuje, jak soubor propojuje domácí a hostující scénu.</p>
-                                <a class="pill-button pill-button--warm" href="#kontakt">Podrobnosti</a>
+                    <section id="program">
+                        <div class="container">
+                            <div class="section-heading">
+                                <span class="section-heading__line"></span>
+                                <h2>Aktuální program</h2>
+                                <span class="section-heading__line"></span>
                             </div>
-                        </article>
-                    </div>
-                </div>
-            </section>
 
-            <section class="history-section" id="o-nas">
-                <div class="container">
-                    <div class="section-heading section-heading--accent">
-                        <span class="section-heading__line"></span>
-                        <h2>Soubor od roku 1921</h2>
-                        <span class="section-heading__line"></span>
-                    </div>
+                            <div class="cards-grid">
+                                <article class="show-card">
+                                    <img src="program/jak-honza.jpg"
+                                        alt="Scéna z představení Jak Honza vyzrál na princeznu">
+                                    <div class="show-card__body">
+                                        <h3>Jak Honza vyzrál na
+                                            princeznu</h3>
+                                        <p class="meta separated">
+                                            <span class="day">10. leden
+                                                2026</span>
+                                            <span>
+                                                15:00 </span>
+                                            <span>DDM
+                                                Kamarád Třemošná</span></p>
+                                        <p>Lednové sobotní představení na
+                                            domovské scéně souboru pro malé
+                                            i
+                                            velké diváky.</p>
+                                        <p
+                                            class="show-card__detail">Programová
+                                            řada otevírá sezónní blok
+                                            klasickou
+                                            pohádkou, která navazuje na
+                                            dlouhodobou tradici rodinných
+                                            představení v DDM Kamarád.</p>
 
-                    <div class="history-grid">
-                        <div class="history-copy">
-                            <p class="history-copy__title">O třemošenském souboru</p>
-                            <p>
-                                Třemošenský loutkářský soubor patří k nejstarším stále činným
-                                amatérským souborům v západních Čechách. Domovskou scénu má
-                                v DDM Kamarád Třemošná a pravidelně hostuje na dalších místech
-                                v regionu i mimo něj.
-                            </p>
-                            <p>
-                                Na původním webu najdete podrobněji historii, současný soubor,
-                                seznam členů, místa hostování i materiály k grantům a fotoarchivu.
-                            </p>
-                            <p>
-                                Samostatné podstránky připomínají také osobnost Ing. Františka Čečila,
-                                zřizovatele DDM Kamarád Třemošná a příznivce, kteří soubor podporovali
-                                při jeho výjezdech i při péči o loutky, scénu a zázemí.
-                            </p>
-                           
+                                    </div>
+                                </article>
+
+                                <article class="show-card">
+                                    <img src="program/aladin.jpg"
+                                        alt="Scéna z představení Aladinova kouzelná lampa">
+                                    <div class="show-card__body">
+                                        <h3>Aladinova kouzelná lampa</h3>
+                                        <p class="meta separated"><span
+                                                class="day">7. únor
+                                                2026</span>
+                                            <span>15:00</span>
+                                            <span>DDM
+                                                Kamarád Třemošná</span></p>
+                                        <p>Únorový titul z aktuální sezóny
+                                            hraný
+                                            na domovské scéně v
+                                            Třemošné.</p>
+                                        <p class="show-card__detail">Na webu
+                                            patří mezi ukázky širšího
+                                            repertoáru, který vedle
+                                            klasických
+                                            látek nabízí i pohádky s
+                                            orientální
+                                            nebo dobrodružnou
+                                            atmosférou.</p>
+                                    </div>
+                                </article>
+
+                                <article class="show-card">
+                                    <img src="program/kasparek.jpg"
+                                        alt="Scéna z představení Kašpárek vaří živou vodu, O pyšné base">
+                                    <div class="show-card__body">
+                                        <h3>Kašpárek vaří živou vodu, O
+                                            pyšné
+                                            base</h3>
+                                        <p class="meta separated"><span
+                                                class="day">14. březen
+                                                2026</span>
+                                            <span>15:00</span>
+                                            <span>DDM
+                                                Kamarád Třemošná</span></p>
+                                        <p>Březnové představení, které
+                                            soubor
+                                            uvádí doma i při zájezdových
+                                            vystoupeních.</p>
+                                        <p class="show-card__detail">Stejný
+                                            titul se v jarní části sezóny
+                                            objevuje i na výjezdu do
+                                            Holoubkova,
+                                            což dobře ukazuje, jak soubor
+                                            propojuje domácí a hostující
+                                            scénu.</p>
+
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="section-note">
+                                <p>Vstupné je 50 Kč.</p>
+                                <p>Vstupenky na
+                                    představení v DDM
+                                    Kamarád se prodávají 20 minut
+                                    před začátkem. </p>
+                                <p>U zájezdových
+                                    představení
+                                    zajišťují prodej jednotliví
+                                    pořadatelé.</p>
+                            </div>
                         </div>
+                    </section>
 
-                        <div class="polaroid-stack" id="galerie" aria-label="Historické fotografie souboru">
-                            <figure class="polaroid polaroid--old">
-                                <div class="polaroid__image"></div>
-                                <figcaption>Loutkáři v roce 1947</figcaption>
-                            </figure>
-                            <figure class="polaroid polaroid--new">
-                                <div class="polaroid__image"></div>
-                                <figcaption>Scéna v DDM Kamarád</figcaption>
-                            </figure>
+                    <section class="history-section" id="o-nas">
+                        <div class="container">
+                            <div
+                                class="section-heading section-heading--accent">
+                                <span class="section-heading__line"></span>
+                                <h2>Soubor od roku 1921</h2>
+                                <span class="section-heading__line"></span>
+                            </div>
+
+                            <div class="history-grid">
+                                <div class="history-copy">
+
+                                    <p>
+                                        Třemošenský loutkářský soubor patří
+                                        k
+                                        nejstarším stále činným
+                                        amatérským souborům v západních
+                                        Čechách.
+                                        Domovskou scénu má
+                                        v DDM Kamarád Třemošná a pravidelně
+                                        hostuje na dalších místech
+                                        v regionu i mimo něj.
+                                    </p>
+                                    <p>
+                                        Na původním webu najdete podrobněji
+                                        historii, současný soubor,
+                                        seznam členů, místa hostování i
+                                        materiály k grantům a fotoarchivu.
+                                    </p>
+                                    <p>
+                                        Samostatné podstránky připomínají
+                                        také
+                                        osobnost Ing. Františka Čečila,
+                                        zřizovatele DDM Kamarád Třemošná a
+                                        příznivce, kteří soubor podporovali
+                                        při jeho výjezdech i při péči o
+                                        loutky,
+                                        scénu a zázemí.
+                                    </p>
+
+                                </div>
+
+                                <div class="polaroid-stack" id="galerie"
+                                    aria-label="Historické fotografie souboru">
+                                    <figure class="polaroid polaroid--old">
+                                        <div class="polaroid__image"></div>
+                                        <figcaption>Loutkáři v roce
+                                            1947</figcaption>
+                                    </figure>
+                                    <figure class="polaroid polaroid--new">
+                                        <div class="polaroid__image"></div>
+                                        <figcaption>Scéna v DDM
+                                            Kamarád</figcaption>
+                                    </figure>
+                                </div>
+                            </div>
                         </div>
-                    </div>
-                </div>
-            </section>
+                    </section>
 
-            <section id="repertoar">
-                <div class="container">
-                    <div class="section-heading">
-                        <span class="section-heading__line"></span>
-                        <h2>Kompletní repertoár</h2>
-                        <span class="section-heading__line"></span>
-                    </div>
+                    <section id="repertoar">
+                        <div class="container">
+                            <div class="section-heading">
+                                <span class="section-heading__line"></span>
+                                <h2>Kompletní repertoár</h2>
+                                <span class="section-heading__line"></span>
+                            </div>
 
-                    <p class="section-note">
-                        Na repertoáru souboru jsou klasické i méně známé pohádky pro děti od 3, 5 i 7 let,
-                        v délce od přibližně 20 do 60 minut. Hraje se marionetami, maňásky i javajkami.
-                    </p>
-                    <p class="section-note">
-                        Podrobné karty jednotlivých titulů na původním webu běžně obsahují stručný děj,
-                        věkovou vhodnost, typ použitých loutek, délku představení, jména realizátorů a fotografie
-                        z inscenace. Zde jsou shrnuty alespoň hlavní repertoárové okruhy a reprezentativní tituly.
-                    </p>
+                            <p class="section-note">
+                                Na repertoáru souboru jsou klasické i méně
+                                známé
+                                pohádky pro děti od 3, 5 i 7 let,
+                                v délce od přibližně 20 do 60 minut. Hraje
+                                se
+                                marionetami, maňásky i javajkami.
+                            </p>
+                            <p class="section-note">
+                                Podrobné karty jednotlivých titulů na
+                                původním
+                                webu běžně obsahují stručný děj,
+                                věkovou vhodnost, typ použitých loutek,
+                                délku
+                                představení, jména realizátorů a fotografie
+                                z inscenace. Zde jsou shrnuty alespoň hlavní
+                                repertoárové okruhy a reprezentativní
+                                tituly.
+                            </p>
 
-                    <div class="info-grid info-grid--three">
-                        <article class="info-card">
-                            <h3>Maňásci</h3>
-                            <p>
-                                Spodem vedené loutky pro bezprostřední kontakt s publikem. Na původním webu je
-                                doprovází ukázky z pohádky Kouzelná galoše.
-                            </p>
-                            <p>
-                                Tato část repertoáru míří hlavně na nejmenší publikum a staví na rychlé akci,
-                                výrazné stylizaci postav a velmi přímém kontaktu s dětským divákem.
-                            </p>
-                            <p class="info-card__list">
-                                Adámek mezi broučky · Červená Karkulka · Chytrá princezna · O Smolíčkovi
-                            </p>
-                        </article>
+                            <div class="info-grid info-grid--three">
+                                <article class="info-card">
+                                    <h3>Maňásci</h3>
+                                    <p>
+                                        Spodem vedené loutky pro
+                                        bezprostřední
+                                        kontakt s publikem. Na původním webu
+                                        je
+                                        doprovází ukázky z pohádky Kouzelná
+                                        galoše.
+                                    </p>
+                                    <p>
+                                        Tato část repertoáru míří hlavně na
+                                        nejmenší publikum a staví na rychlé
+                                        akci,
+                                        výrazné stylizaci postav a velmi
+                                        přímém
+                                        kontaktu s dětským divákem.
+                                    </p>
+                                    <p class="info-card__list">
+                                        Adámek mezi broučky · Červená
+                                        Karkulka ·
+                                        Chytrá princezna · O Smolíčkovi
+                                    </p>
+                                </article>
 
-                        <article class="info-card">
-                            <h3>Marionety</h3>
-                            <p>
-                                Závěsné loutky voděné drátem nebo na nitích. Web připomíná hlavně marionetové
-                                inscenace a práci Františka Čečila a dalších výtvarníků souboru.
-                            </p>
-                            <p>
-                                Právě marionetová linie nejvýrazněji propojuje dnešní soubor s historickou tradicí
-                                třemošenského loutkářství a se starší výpravou, řezbou i scénografií.
-                            </p>
-                            <p class="info-card__list">
-                                Čert a Káča · Honza u krále · Kašpárek v pekle · Zlatovláska
-                            </p>
-                        </article>
+                                <article class="info-card">
+                                    <h3>Marionety</h3>
+                                    <p>
+                                        Závěsné loutky voděné drátem nebo na
+                                        nitích. Web připomíná hlavně
+                                        marionetové
+                                        inscenace a práci Františka Čečila a
+                                        dalších výtvarníků souboru.
+                                    </p>
+                                    <p>
+                                        Právě marionetová linie nejvýrazněji
+                                        propojuje dnešní soubor s
+                                        historickou
+                                        tradicí
+                                        třemošenského loutkářství a se
+                                        starší
+                                        výpravou, řezbou i scénografií.
+                                    </p>
+                                    <p class="info-card__list">
+                                        Čert a Káča · Honza u krále ·
+                                        Kašpárek v
+                                        pekle · Zlatovláska
+                                    </p>
+                                </article>
 
-                        <article class="info-card">
-                            <h3>Javajky</h3>
-                            <p>
-                                Loutky vedené spodem s výraznou gestikou. Na webu je jako ukázka uvedena pohádka
-                                O Slunečníku, Měsíčníku a Větrníku.
-                            </p>
-                            <p>
-                                Javajky dávají inscenacím dynamičtější pohyb a výraznější gesta, proto se dobře hodí
-                                pro dobrodružnější a výpravnější tituly s rychlejším tempem.
-                            </p>
-                            <p class="info-card__list">
-                                O Slunečníku, Měsíčníku a Větrníku · Aladinova kouzelná lampa · Popelka
-                            </p>
-                        </article>
-                    </div>
-                </div>
-            </section>
-
-            <section id="zajezdy">
-                <div class="container">
-                    <div class="section-heading section-heading--accent">
-                        <span class="section-heading__line"></span>
-                        <h2>Zájezdová představení</h2>
-                        <span class="section-heading__line"></span>
-                    </div>
-
-                    <div class="info-grid info-grid--touring">
-                        <article class="info-card info-card--stat">
-                            <strong>90+</strong>
-                            <span>měst a obcí po celé ČR od roku 1946</span>
-                        </article>
-                        <article class="info-card info-card--stat">
-                            <strong>20</strong>
-                            <span>zájezdových titulů pro interiér i exteriér</span>
-                        </article>
-                        <article class="info-card info-card--stat">
-                            <strong>450+</strong>
-                            <span>odehraných představení v samotné Třemošné</span>
-                        </article>
-                    </div>
-
-                    <div class="split-copy">
-                        <div>
-                            <p>
-                                Soubor nabízí pohádky přímo u pořadatelů, a to v sálech i venkovních prostorech.
-                                Na původním webu uvádí vystoupení například ve Šlapanicích, Kolovči, Kladrubech,
-                                na Velehradě, na Výstavišti v Praze nebo v Horšovském Týně.
-                            </p>
-                            <p>
-                                Přehled míst, kde soubor hrál, ukazuje mimořádně široký záběr: od malých obcí přes
-                                městské slavnosti až po netradiční prostory typu amfiteátr, klášter nebo průmyslový areál.
-                            </p>
+                                <article class="info-card">
+                                    <h3>Javajky</h3>
+                                    <p>
+                                        Loutky vedené spodem s výraznou
+                                        gestikou. Na webu je jako ukázka
+                                        uvedena
+                                        pohádka
+                                        O Slunečníku, Měsíčníku a Větrníku.
+                                    </p>
+                                    <p>
+                                        Javajky dávají inscenacím
+                                        dynamičtější
+                                        pohyb a výraznější gesta, proto se
+                                        dobře
+                                        hodí
+                                        pro dobrodružnější a výpravnější
+                                        tituly
+                                        s rychlejším tempem.
+                                    </p>
+                                    <p class="info-card__list">
+                                        O Slunečníku, Měsíčníku a Větrníku ·
+                                        Aladinova kouzelná lampa · Popelka
+                                    </p>
+                                </article>
+                            </div>
                         </div>
-                        <div>
-                            <p>
-                                Nabídku zájezdových titulů má web ke stažení v PDF včetně věkové vhodnosti,
-                                délky a technických podmínek. Pro termín stačí kontaktovat soubor na telefonu
-                                608 855 141 nebo e-mailem loutkove@divadlotremosna.cz.
-                            </p>
-                            <p>
-                                Praktická nabídka je postavená tak, aby si pořadatel mohl rychle vybrat titul podle
-                                prostoru, publika i délky programu, a následně se se souborem domluvit na vhodném termínu.
-                            </p>
+                    </section>
+
+                    <section id="zajezdy">
+                        <div class="container">
+                            <div
+                                class="section-heading section-heading--accent">
+                                <span class="section-heading__line"></span>
+                                <h2>Zájezdová představení</h2>
+                                <span class="section-heading__line"></span>
+                            </div>
+
+                            <div class="info-grid info-grid--touring">
+                                <article class="info-card info-card--stat">
+                                    <strong>90+</strong>
+                                    <span>měst a obcí po celé ČR od roku
+                                        1946</span>
+                                </article>
+                                <article class="info-card info-card--stat">
+                                    <strong>20</strong>
+                                    <span>zájezdových titulů pro interiér i
+                                        exteriér</span>
+                                </article>
+                                <article class="info-card info-card--stat">
+                                    <strong>450+</strong>
+                                    <span>odehraných představení v samotné
+                                        Třemošné</span>
+                                </article>
+                            </div>
+
+                            <div class="split-copy">
+                                <div>
+                                    <p>
+                                        Soubor nabízí pohádky přímo u
+                                        pořadatelů, a to v sálech i
+                                        venkovních
+                                        prostorech.
+                                        Na původním webu uvádí vystoupení
+                                        například ve Šlapanicích, Kolovči,
+                                        Kladrubech,
+                                        na Velehradě, na Výstavišti v Praze
+                                        nebo
+                                        v Horšovském Týně.
+                                    </p>
+                                    <p>
+                                        Přehled míst, kde soubor hrál,
+                                        ukazuje
+                                        mimořádně široký záběr: od malých
+                                        obcí
+                                        přes
+                                        městské slavnosti až po netradiční
+                                        prostory typu amfiteátr, klášter
+                                        nebo
+                                        průmyslový areál.
+                                    </p>
+                                </div>
+                                <div>
+                                    <p>
+                                        Nabídku zájezdových titulů má web ke
+                                        stažení v PDF včetně věkové
+                                        vhodnosti,
+                                        délky a technických podmínek. Pro
+                                        termín
+                                        stačí kontaktovat soubor na telefonu
+                                        608 855 141 nebo e-mailem
+                                        loutkove@divadlotremosna.cz.
+                                    </p>
+                                    <p>
+                                        Praktická nabídka je postavená tak,
+                                        aby
+                                        si pořadatel mohl rychle vybrat
+                                        titul
+                                        podle
+                                        prostoru, publika i délky programu,
+                                        a
+                                        následně se se souborem domluvit na
+                                        vhodném termínu.
+                                    </p>
+                                </div>
+                            </div>
                         </div>
-                    </div>
+                    </section>
+
+                    <section id="granty">
+                        <div class="container">
+                            <div class="section-heading">
+                                <span class="section-heading__line"></span>
+                                <h2>Granty a projekty</h2>
+                                <span class="section-heading__line"></span>
+                            </div>
+
+                            <div class="info-grid info-grid--two">
+                                <article class="info-card">
+                                    <h3>Projekt „Z pohádky do pohádky již 90
+                                        let“</h3>
+                                    <p>
+                                        Grantová stránka představuje projekt
+                                        připravený k 90. výročí souboru.
+                                        Jeho
+                                        cílem
+                                        bylo přiblížit dětem tradiční české
+                                        loutkové divadlo, různé typy loutek
+                                        i
+                                        historii
+                                        třemošenského souboru.
+                                    </p>
+                                    <p>
+                                        Důležitou součástí projektu bylo
+                                        také
+                                        to, že si děti mohly po představení
+                                        loutky prohlédnout,
+                                        dozvědět se něco o jejich ovládání a
+                                        vyzkoušet si základní principy práce
+                                        s
+                                        nimi.
+                                    </p>
+                                </article>
+
+                                <article class="info-card">
+                                    <h3>Časové rozložení</h3>
+                                    <p>
+                                        Podle webu byl projekt rozvržen na
+                                        celý
+                                        rok 2011, zahrnoval více než 20
+                                        představení,
+                                        domácí i zájezdová uvedení a také
+                                        výtvarnou soutěž „Namaluj pohádku“
+                                        pro
+                                        MŠ a ZŠ.
+                                    </p>
+                                    <p>
+                                        Soutěž probíhala od dubna do října a
+                                        vyústila v listopadové oslavy
+                                        výročí,
+                                        takže grantová
+                                        stránka dokumentuje nejen podporu
+                                        kultury, ale i konkrétní práci s
+                                        dětským
+                                        publikem.
+                                    </p>
+                                </article>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section id="galerie">
+                        <div class="container">
+                            <div
+                                class="section-heading section-heading--accent">
+                                <span class="section-heading__line"></span>
+                                <h2>Fotoarchiv</h2>
+                                <span class="section-heading__line"></span>
+                            </div>
+
+                            <p class="section-note">
+                                Fotoarchiv na původním webu sahá od roku
+                                1947 do
+                                roku 2012 a novější fotografie odkazuje
+                                na veřejný facebookový profil souboru.
+                            </p>
+                            <p class="section-note">
+                                Archiv neslouží jen jako galerie. Je to také
+                                kronika souboru: od starých scén a loutek,
+                                přes zkoušky a premiéry, až po přehlídky,
+                                výroční oslavy, mikulášské akce, výstavy a
+                                zájezdy.
+                            </p>
+
+                            <div class="archive-strip">
+                                <article class="archive-year">
+                                    <h3>1947–1979</h3>
+                                    <p>
+                                        Historické snímky souboru, nové
+                                        loutky,
+                                        stálá scéna, krajské přehlídky a
+                                        oslavy
+                                        výročí.
+                                    </p>
+                                    <p>
+                                        Objevují se zde například Alšovy
+                                        loutky
+                                        z roku 1947, přístavba jeviště z
+                                        roku
+                                        1949
+                                        nebo fotografie ze zájezdů a
+                                        přehlídek v
+                                        sedmdesátých letech.
+                                    </p>
+                                </article>
+                                <article class="archive-year">
+                                    <h3>1980–2001</h3>
+                                    <p>
+                                        Zkoušky, premiéry, zájezdy, oslavy
+                                        80
+                                        let souboru i zázemí v DDM Kamarád.
+                                    </p>
+                                    <p>
+                                        Tato vrstva archivu zachycuje
+                                        generační
+                                        proměnu souboru, přípravu inscenací
+                                        a
+                                        také
+                                        výjezdy s tituly jako Čert a Káča
+                                        nebo
+                                        Jak Honza vyzrál na princeznu.
+                                    </p>
+                                </article>
+                                <article class="archive-year">
+                                    <h3>2002–2012</h3>
+                                    <p>
+                                        Rozsáhlý archiv hostování,
+                                        mikulášských
+                                        akcí, slavností, výstav a
+                                        jubilejních
+                                        oslav.
+                                    </p>
+                                    <p>
+                                        Patří sem i oslavy 90. výročí v roce
+                                        2011, výjezdy na hrad Loket, městské
+                                        slavnosti,
+                                        klášter Chotěšov nebo poutě a
+                                        přehlídky
+                                        v různých regionech.
+                                    </p>
+                                </article>
+                            </div>
+                        </div>
+                    </section>
+                </main>
+                <svg height="0" width="0" aria-hidden="true">
+                    <defs>
+                        <clippath id="wave" clipPathUnits="objectBoundingBox">
+                            <path d="M0,0.2
+C0.084,0.2 0.084,0.23 0.167,0.23
+C0.25,0.23 0.25,0.2 0.333,0.2
+C0.417,0.2 0.417,0.23 0.5,0.23
+C0.583,0.23 0.583,0.2 0.667,0.2
+C0.75,0.2 0.75,0.23 0.833,0.23
+C0.917,0.23 0.917,0.2 1,0.2
+L1,1 L0,1 Z" />
+                        </clippath>
+                        <clippath id="hero" clipPathUnits="objectBoundingBox">
+                            <path
+                                d="M0.72,1 C0.36,1 0,0.76 0,0.28 C0,-0.04 0.36,-0.44 0.72,-0.44 L1,-0.44 L1,1 Z" />
+                        </defs>
+                    </svg>
+                    <footer id="kontakt">
+                        <div class="container">
+                            <div>
+                                <span class="brand-text">
+                                    <strong>Loutkové divadlo</strong>
+                                    <span>Třemošná</span>
+                                </span>
+                                <div class="separated">
+                                    <div>Radek Koňařík</div>
+                                    <div>mobil <a
+                                            href="tel:+420608855141">608
+                                            855
+                                            141</a></div>
+                                    <div><a
+                                            href="mailto:loutkove@divadlotremosna.cz">loutkove@divadlotremosna.cz</a></div>
+
+                                    <div>DDM Kamarád Třemošná</div>
+                                    <div>Tyršova916</div><div>
+                                        330 11
+                                        Třemošná</div>
+                                </div>
+                            </div>
+                        </div>
+                    </footer>
                 </div>
-            </section>
 
-            <section id="granty">
-                <div class="container">
-                    <div class="section-heading">
-                        <span class="section-heading__line"></span>
-                        <h2>Granty a projekty</h2>
-                        <span class="section-heading__line"></span>
-                    </div>
-
-                    <div class="info-grid info-grid--two">
-                        <article class="info-card">
-                            <h3>Projekt „Z pohádky do pohádky již 90 let“</h3>
-                            <p>
-                                Grantová stránka představuje projekt připravený k 90. výročí souboru. Jeho cílem
-                                bylo přiblížit dětem tradiční české loutkové divadlo, různé typy loutek i historii
-                                třemošenského souboru.
-                            </p>
-                            <p>
-                                Důležitou součástí projektu bylo také to, že si děti mohly po představení loutky prohlédnout,
-                                dozvědět se něco o jejich ovládání a vyzkoušet si základní principy práce s nimi.
-                            </p>
-                        </article>
-
-                        <article class="info-card">
-                            <h3>Časové rozložení</h3>
-                            <p>
-                                Podle webu byl projekt rozvržen na celý rok 2011, zahrnoval více než 20 představení,
-                                domácí i zájezdová uvedení a také výtvarnou soutěž „Namaluj pohádku“ pro MŠ a ZŠ.
-                            </p>
-                            <p>
-                                Soutěž probíhala od dubna do října a vyústila v listopadové oslavy výročí, takže grantová
-                                stránka dokumentuje nejen podporu kultury, ale i konkrétní práci s dětským publikem.
-                            </p>
-                        </article>
-                    </div>
-                </div>
-            </section>
-
-            <section id="galerie">
-                <div class="container">
-                    <div class="section-heading section-heading--accent">
-                        <span class="section-heading__line"></span>
-                        <h2>Fotoarchiv</h2>
-                        <span class="section-heading__line"></span>
-                    </div>
-
-                    <p class="section-note">
-                        Fotoarchiv na původním webu sahá od roku 1947 do roku 2012 a novější fotografie odkazuje
-                        na veřejný facebookový profil souboru.
-                    </p>
-                    <p class="section-note">
-                        Archiv neslouží jen jako galerie. Je to také kronika souboru: od starých scén a loutek,
-                        přes zkoušky a premiéry, až po přehlídky, výroční oslavy, mikulášské akce, výstavy a zájezdy.
-                    </p>
-
-                    <div class="archive-strip">
-                        <article class="archive-year">
-                            <h3>1947–1979</h3>
-                            <p>
-                                Historické snímky souboru, nové loutky, stálá scéna, krajské přehlídky a oslavy výročí.
-                            </p>
-                            <p>
-                                Objevují se zde například Alšovy loutky z roku 1947, přístavba jeviště z roku 1949
-                                nebo fotografie ze zájezdů a přehlídek v sedmdesátých letech.
-                            </p>
-                        </article>
-                        <article class="archive-year">
-                            <h3>1980–2001</h3>
-                            <p>
-                                Zkoušky, premiéry, zájezdy, oslavy 80 let souboru i zázemí v DDM Kamarád.
-                            </p>
-                            <p>
-                                Tato vrstva archivu zachycuje generační proměnu souboru, přípravu inscenací a také
-                                výjezdy s tituly jako Čert a Káča nebo Jak Honza vyzrál na princeznu.
-                            </p>
-                        </article>
-                        <article class="archive-year">
-                            <h3>2002–2012</h3>
-                            <p>
-                                Rozsáhlý archiv hostování, mikulášských akcí, slavností, výstav a jubilejních oslav.
-                            </p>
-                            <p>
-                                Patří sem i oslavy 90. výročí v roce 2011, výjezdy na hrad Loket, městské slavnosti,
-                                klášter Chotěšov nebo poutě a přehlídky v různých regionech.
-                            </p>
-                        </article>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <footer class="site-footer" id="kontakt">
-            <div class="container site-footer__row">
-                <div>
-
-                    <span class="brand-text">
-                        <strong>Loutkové divadlo</strong>
-                        <span>Třemošná</span>
-                    </span>
-                    <p>Radek Koňařík 
-                        <span class="contact-separator"></span>
-                        mobil <a href="tel:+420608855141">608 855 141</a>
-                        <span class="contact-separator"></span>
-                        <a href="mailto:loutkove@divadlotremosna.cz">loutkove@divadlotremosna.cz</a>
-                        <span class="contact-separator"></span>
-                        DDM Kamarád Třemošná<span class="contact-separator"></span>Tyršova 916, 330 11 Třemošná</p>
-                </div>
-
-            </div>
-        </footer>
-    </div>
-    <svg>
-    <clipPath id="wave" clipPathUnits="objectBoundingBox">
-<path d="M0,0.2
-  C0.084,0.2 0.084,0.23 0.167,0.23
-  C0.25,0.23 0.25,0.2 0.333,0.2
-  C0.417,0.2 0.417,0.23 0.5,0.23
-  C0.583,0.23 0.583,0.2 0.667,0.2
-  C0.75,0.2 0.75,0.23 0.833,0.23
-  C0.917,0.23 0.917,0.2 1,0.2
-  L1,1 L0,1 Z"/>
-    </clipPath>
-</svg>
-</body>
-</html>
+            </body>
+        </html>
